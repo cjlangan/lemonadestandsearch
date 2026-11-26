@@ -80,9 +80,8 @@ npm run dev
 
 # TODO:
 
-- [ ] Set up cron script!
 - [ ] Purchase a proper domain
-- [ ] Reddit Post to advertise
-- [ ] Add dark mode and theme toggle
 - [ ] Add link to GitHub
+- [ ] Add dark mode and theme toggle
 - [ ] Add "Buy me a coffee"
+- [ ] Reddit Post to advertise
